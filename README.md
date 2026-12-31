@@ -1,10 +1,9 @@
 # Ayrax Builds
 
-I build apps, Roblox games and videos with AI, and I share the free tools I find on the way.
+Software engineer building full-stack apps, AI workflows, and developer tools—sharing the best free open-source finds along the way.
+- 📱 **[RaxTrack](https://raxtrack.netlify.app)**: offline-first iOS workout tracker built with React Native & Expo — suggests the weight to add on your next set
+- 🧰 **[awesome-free-ai-tools](https://github.com/ayraxbuilds/awesome-free-ai-tools)**: curated list of free AI tools, developer utilities, and open-source repos featured in my reels
+- 🎬 **Instagram**: [@ayraxbuilds](https://www.instagram.com/ayraxbuilds/) — daily dev, software engineering, and free open-source AI finds
+- 💬 **Discord**: [discord.gg/APA7gYAK8m](https://discord.gg/APA7gYAK8m) — starter kits, AI workflows, skills, and community resources
 
-- 📱 **RaxTrack**: my free iPhone workout log ([raxtrack.netlify.app](https://raxtrack.netlify.app))
-- 🧰 **[awesome-free-ai-tools](https://github.com/ayraxbuilds/awesome-free-ai-tools)**: every free AI tool and open-source repo from my reels, with the link
-- 🎬 **Instagram**: [@ayraxbuilds](https://www.instagram.com/ayraxbuilds/), one new free AI tool every day
-- 💬 **Discord**: [discord.gg/APA7gYAK8m](https://discord.gg/APA7gYAK8m), free kits, skills and AI tools
-
-Commented a keyword under a reel? Your link is in [awesome-free-ai-tools](https://github.com/ayraxbuilds/awesome-free-ai-tools) and in the Discord `#free-ai-tools` forum.
+Looking for a link from a reel? Grab it in [awesome-free-ai-tools](https://github.com/ayraxbuilds/awesome-free-ai-tools) or the Discord `#free-ai-tools` forum.
